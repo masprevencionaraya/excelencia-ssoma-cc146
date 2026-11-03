@@ -1,6 +1,6 @@
 """Crea la planilla «Matriz OKR-KPI 2026 - CC-146.xlsx» (vacía, lista para cargar datos).
 
-Uso:  python herramientas/crear_planilla.py catalogo.json "planilla/Matriz OKR-KPI 2026 - CC-146.xlsx"
+Uso:  python herramientas/crear_planilla.py herramientas/catalogo.json "planilla/Matriz OKR-KPI 2026 - CC-146.xlsx"
 El catálogo trae los 28 indicadores con su foco, tipo, meta y ponderación base.
 """
 import json, sys

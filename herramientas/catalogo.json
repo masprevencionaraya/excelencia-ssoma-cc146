@@ -1,0 +1,228 @@
+{
+ "cat": [
+  {
+   "id": "rep_total",
+   "foco": "AT",
+   "nombre": "Reportabilidad total",
+   "tipo": "pct",
+   "meta": 0.2,
+   "pond": 0.2
+  },
+  {
+   "id": "hap",
+   "foco": "AT",
+   "nombre": "Hallazgos de alto potencial (HAP)",
+   "tipo": "pct",
+   "meta": 0.1,
+   "pond": 0.2
+  },
+  {
+   "id": "txv",
+   "foco": "AT",
+   "nombre": "Tarjetas por la Vida (TxV)",
+   "tipo": "pct",
+   "meta": 0.05,
+   "pond": 0.2
+  },
+  {
+   "id": "lmg_c",
+   "foco": "AT",
+   "nombre": "Actividades críticas LMG Central",
+   "tipo": "pct",
+   "meta": 1.0,
+   "pond": 0.2
+  },
+  {
+   "id": "lmg_o",
+   "foco": "AT",
+   "nombre": "Actividades críticas LMG Operativa",
+   "tipo": "pct",
+   "meta": 1.0,
+   "pond": 0.2
+  },
+  {
+   "id": "adm_c",
+   "foco": "GP",
+   "nombre": "Adm. del riesgo LMG Central",
+   "tipo": "pct",
+   "meta": 1.0,
+   "pond": 0.05
+  },
+  {
+   "id": "adm_o",
+   "foco": "GP",
+   "nombre": "Adm. del riesgo LMG Operativa",
+   "tipo": "pct",
+   "meta": 1.0,
+   "pond": 0.05
+  },
+  {
+   "id": "ad_paes",
+   "foco": "GP",
+   "nombre": "Adhesión PAES",
+   "tipo": "pct",
+   "meta": 0.95,
+   "pond": 0.1
+  },
+  {
+   "id": "cu_paes",
+   "foco": "GP",
+   "nombre": "Cumplimiento PAES",
+   "tipo": "pct",
+   "meta": 0.95,
+   "pond": 0.15
+  },
+  {
+   "id": "cc_paes",
+   "foco": "GP",
+   "nombre": "Controles críticos PAES",
+   "tipo": "pct",
+   "meta": 0.3,
+   "pond": 0.1
+  },
+  {
+   "id": "ad_cphs",
+   "foco": "GP",
+   "nombre": "Adhesión CPHS al PAES",
+   "tipo": "pct",
+   "meta": 1.0,
+   "pond": 0.05
+  },
+  {
+   "id": "cu_cphs",
+   "foco": "GP",
+   "nombre": "Cumplimiento CPHS al PAES",
+   "tipo": "pct",
+   "meta": 0.95,
+   "pond": 0.1
+  },
+  {
+   "id": "gesco_ma",
+   "foco": "GP",
+   "nombre": "GESCO Medio Ambiente",
+   "tipo": "pct",
+   "meta": 0.95,
+   "pond": 0.05
+  },
+  {
+   "id": "gesco_so",
+   "foco": "GP",
+   "nombre": "GESCO Salud Ocupacional",
+   "tipo": "pct",
+   "meta": 0.95,
+   "pond": 0.05
+  },
+  {
+   "id": "gesco_seg",
+   "foco": "GP",
+   "nombre": "GESCO Seguridad",
+   "tipo": "pct",
+   "meta": 0.95,
+   "pond": 0.05
+  },
+  {
+   "id": "ad_sim",
+   "foco": "GP",
+   "nombre": "Adhesión simulacro documental",
+   "tipo": "pct",
+   "meta": 1.0,
+   "pond": 0.05
+  },
+  {
+   "id": "cu_sim",
+   "foco": "GP",
+   "nombre": "Cumplimiento simulacro documental",
+   "tipo": "pct",
+   "meta": 0.95,
+   "pond": 0.05
+  },
+  {
+   "id": "alc",
+   "foco": "GP",
+   "nombre": "Plan de alcohol y drogas",
+   "tipo": "pct",
+   "meta": 0.95,
+   "pond": 0.05
+  },
+  {
+   "id": "cvs",
+   "foco": "GP",
+   "nombre": "Campaña de verano seguro",
+   "tipo": "pct",
+   "meta": 0.95,
+   "pond": 0.05
+  },
+  {
+   "id": "s360",
+   "foco": "GP",
+   "nombre": "Usabilidad SSOMA 360",
+   "tipo": "pct",
+   "meta": 0.95,
+   "pond": 0.15
+  },
+  {
+   "id": "capac",
+   "foco": "AC",
+   "nombre": "Cumplimiento plan de capacitación",
+   "tipo": "pct",
+   "meta": 1.0,
+   "pond": 0.2
+  },
+  {
+   "id": "iap_sai",
+   "foco": "AC",
+   "nombre": "IAP cerrados en SAI",
+   "tipo": "pct",
+   "meta": 1.0,
+   "pond": 0.25
+  },
+  {
+   "id": "iap_ces",
+   "foco": "AC",
+   "nombre": "IAP con aprendizajes en CES / GT",
+   "tipo": "pct",
+   "meta": 1.0,
+   "pond": 0.25
+  },
+  {
+   "id": "precur",
+   "foco": "AC",
+   "nombre": "Repetición de precursores",
+   "tipo": "int",
+   "meta": 0.0,
+   "pond": 0.3
+  },
+  {
+   "id": "cultura",
+   "foco": "EG",
+   "nombre": "Cultura de seguridad",
+   "tipo": "int",
+   "meta": 2.0,
+   "pond": 0.3
+  },
+  {
+   "id": "cert_cphs",
+   "foco": "EG",
+   "nombre": "Certificación CPHS oro",
+   "tipo": "pct",
+   "meta": 1.0,
+   "pond": 0.3
+  },
+  {
+   "id": "iso",
+   "foco": "EG",
+   "nombre": "Certificación SGI ISO 14.001 / 45.001",
+   "tipo": "pct",
+   "meta": 1.0,
+   "pond": 0.2
+  },
+  {
+   "id": "pec",
+   "foco": "EG",
+   "nombre": "Certificación PEC de excelencia",
+   "tipo": "pct",
+   "meta": 1.0,
+   "pond": 0.2
+  }
+ ]
+}

@@ -12,7 +12,7 @@ consolidado de Salfa Montajes, dedicado solo a este centro.
 | `planilla/Matriz OKR-KPI 2026 - CC-146.xlsx` | Planilla de carga: 28 indicadores, 4 focos, 12 meses. |
 | `herramientas/generar_tablero.py` | Lee la planilla y escribe `index.html`. |
 | `herramientas/plantilla.html` | Diseño del tablero; el generador inserta los datos en `__DATOS__`. |
-| `herramientas/crear_planilla.py` | Vuelve a crear la planilla vacía desde un catálogo de indicadores. |
+| `herramientas/crear_planilla.py` | Vuelve a crear la planilla vacía desde `herramientas/catalogo.json` (metas y ponderaciones base). |
 
 ## Actualizar el tablero cada mes
 
